@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PINNACLE</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet"/>
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body class="bg-black text-gray-200">
+
+  <!-- NAVBAR -->
+  <header class="fixed top-0 left-0 w-full z-50 bg-black/80 backdrop-blur-md border-b border-white/10">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between">
+      <!-- Logo + Title -->
+      <div class="flex items-center gap-3">
+        <img src="./logo2-removebg-preview.png" alt="Logo" class="h-20 w-20"/>
+        <span class="font-heading text-white text-lg md:text-xl">PINNACLE</span>
+      </div>
+
+      <!-- Desktop Links -->
+      <ul class="hidden md:flex items-center gap-8 font-medium">
+        <li><a class="nav-link" href="#hero">Home</a></li>
+        <li><a class="nav-link" href="#about">About</a></li>
+        <li><a class="nav-link" href="#services">Services</a></li>
+        <li><a class="nav-link" href="#cases">Cases</a></li>
+        <li><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+
+      <!-- Mobile Hamburger Button -->
+      <div class="md:hidden">
+        <button id="menu-btn" class="text-white focus:outline-none text-2xl">☰</button>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <ul id="mobile-menu" class="hidden flex-col bg-black/95 w-full text-center py-4 space-y-4 md:hidden">
+      <li><a class="nav-link block" href="#hero">Home</a></li>
+      <li><a class="nav-link block" href="#about">About</a></li>
+      <li><a class="nav-link block" href="#services">Services</a></li>
+      <li><a class="nav-link block" href="#cases">Cases</a></li>
+      <li><a class="nav-link block" href="#contact">Contact</a></li>
+    </ul>
+  </header>
+
+  <!-- HERO -->
+  <section id="hero" class="relative h-screen w-full flex items-center justify-center text-center select-none">
+    <img src="./nof1.jpg"
+         alt="Noir City"
+         class="absolute inset-0 w-full h-full object-cover grayscale opacity-80"/>
+    <div class="absolute inset-0 bg-black/60"></div>
+
+    <div class="relative z-10 px-6 md:px-12 lg:px-20 max-w-4xl mx-auto">
+      <h1 class="font-heading text-3xl sm:text-4xl md:text-5xl lg:text-6xl text-white mb-4 leading-snug">
+        Uncovering Truth in the Shadows
+      </h1>
+      <p class="text-gray-300 text-sm sm:text-base md:text-lg lg:text-xl">
+        Confidential. Precise. Relentless.
+      </p>
+    </div>
+
+    <!-- Let’s Start Button (fixed center, hover color change, no shift) -->
+    <a href="#about"
+       class="btn-primary absolute bottom-16 left-1/2 -translate-x-1/2 border-2 border-transparent transition-all duration-300">
+       Let’s Start
+    </a>
+
+    <a href="#footer" class="down-arrow absolute bottom-6 left-1/2 -translate-x-1/2 text-white text-3xl">▾</a>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about" class="noir-section bg-[#0f0f10]">
+    <div class="max-w-7xl mx-auto px-6 py-16">
+      <h2 class="section-heading text-center">About Us</h2>
+
+      <div class="mt-12 flex flex-col md:flex-row gap-10 items-center">
+        <!-- Text + Quote -->
+        <div class="md:w-1/2 w-full text-left">
+          <p class="leading-8 text-gray-200">
+            We are a team of seasoned private investigators delivering
+            <span class="font-semibold text-white">evidence-based results</span> with strict confidentiality.
+            Our core expertise spans <span class="font-semibold text-white">corporate investigations, financial fraud,
+            background verification, infidelity inquiries, cybercrime analysis, and missing persons</span>.
+            We follow every lead and document every detail so you can make decisions with clarity.
+          </p>
+          <p class="mt-6 italic text-gray-400">“Every detail matters, and no truth stays hidden for long.”</p>
+        </div>
+
+        <!-- Image -->
+        <div class="md:w-1/2 w-full h-80 md:h-96 rounded-xl overflow-hidden border border-white/10">
+          <img src="./abt.jpg"
+               alt="Detective Office"
+               class="w-full h-full object-cover grayscale"/>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="noir-section bg-black">
+    <div class="max-w-7xl mx-auto px-6 py-16">
+      <h2 class="section-heading text-center">Our Services</h2>
+
+      <div class="mt-12 grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div class="noir-card p-6">
+          <h3 class="text-xl font-semibold text-white mb-2">Corporate Investigations</h3>
+          <p class="text-gray-300">Uncover embezzlement, data leaks, and internal misconduct with discreet, defensible reporting.</p>
+        </div>
+        <div class="noir-card p-6">
+          <h3 class="text-xl font-semibold text-white mb-2">Background Verification</h3>
+          <p class="text-gray-300">Verify identities, employment, litigation, and reputation before you hire or partner.</p>
+        </div>
+        <div class="noir-card p-6">
+          <h3 class="text-xl font-semibold text-white mb-2">Cybercrime & Digital Forensics</h3>
+          <p class="text-gray-300">Analyzed cyber fraud networks, traced digital footprints, and identified perpetrators behind online financial scams.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PREVIOUS CASES -->
+  <section id="cases" class="noir-section bg-[#0f0f10]">
+    <div class="max-w-7xl mx-auto px-6 py-16">
+      <h2 class="section-heading text-center">Previous Cases</h2>
+
+      <div class="mt-12 grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+        <!-- Card 1 -->
+        <div class="noir-card relative overflow-hidden border border-white/10 rounded-xl">
+          <img src="./crp2.jpg"
+               alt="Corporate Fraud"
+               class="w-full h-64 object-cover grayscale"/>
+          <div class="noir-overlay">
+            <p class="px-4">Uncovered multi-million corporate fraud through financial trail and email analysis.</p>
+          </div>
+          <div class="case-title">Cooperate Frauds</div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="noir-card relative overflow-hidden border border-white/10 rounded-xl">
+          <img src="./M2.jpg"
+               alt="Missing Person"
+               class="w-full h-64 object-cover grayscale"/>
+          <div class="noir-overlay">
+            <p class="px-4">Tracked a missing individual across states using travel, device, and CCTV data.</p>
+          </div>
+          <div class="case-title">Missing Person</div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="noir-card relative overflow-hidden border border-white/10 rounded-xl">
+          <img src="./Keyboard-Typing.jpg"
+               alt="Cybercrime"
+               class="w-full h-64 object-cover grayscale"/>
+          <div class="noir-overlay">
+            <p class="px-4">Analyzed cyber fraud networks, traced digital footprints, and identified perpetrators behind online scams.</p>
+          </div>
+          <div class="case-title">Cyber Crime</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="bg-[#0f0f10]">
+    <div class="max-w-7xl mx-auto px-6 py-16">
+      <h2 class="text-center text-4xl font-heading text-white">Contact Us</h2>
+      <p class="text-center text-gray-400 mt-4">Confidential consultations. Expect a response within one business day.</p>
+
+      <form class="mx-auto mt-10 w-full max-w-lg space-y-4">
+        <input type="text" placeholder="Your Name" class="form-input" required/>
+        <input type="email" placeholder="Your Email" class="form-input" required/>
+        <textarea placeholder="Your Message" rows="5" class="form-input" required></textarea>
+        <button type="submit" class="btn-primary w-full">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer" class="bg-black border-t border-white/10 py-8">
+    <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between text-gray-400">
+      <span>© 2025 PINNACLE</span>
+      <div class="flex gap-6 mt-4 md:mt-0">
+        <a href="https://twitter.com" target="_blank" class="hover:text-white transition-colors">
+          <img src="https://img.icons8.com/ios-glyphs/30/ffffff/twitter.png" alt="Twitter"/>
+        </a>
+        <a href="mailto:info@detectivenoir.com" class="hover:text-white transition-colors">
+          <img src="https://img.icons8.com/ios-glyphs/30/ffffff/new-post.png" alt="Email"/>
+        </a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // Mobile menu toggle
+    const menuBtn = document.getElementById('menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    menuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+  </script>
+</body>
+</html>
